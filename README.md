@@ -17,6 +17,9 @@ Technologies used in the project:
 
 Made By:- <h2>Rutul Patel</h2> Connect with me on
 
+![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=rutulpatel07.BWT-Practical)
+
+
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rutulpatel07&label=Profile%20views&color=0e75b6&style=flat" alt="rutulpatel07" /> </p>
 
